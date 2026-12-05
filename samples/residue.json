@@ -1,0 +1,43 @@
+{
+  "gpp_places": 4,
+  "sale": {
+    "selling_price": "300000",
+    "assumed_debt": "0",
+    "cost_basis": "200000",
+    "depreciation": "0",
+    "selling_expenses": "0",
+    "recapture_1245_1250": "0",
+    "year_of_sale": 2026
+  },
+  "payments": [
+    {
+      "year": 2026,
+      "principal": "60000"
+    },
+    {
+      "year": 2027,
+      "principal": "48000"
+    },
+    {
+      "year": 2028,
+      "principal": "48000"
+    },
+    {
+      "year": 2029,
+      "principal": "48000"
+    },
+    {
+      "year": 2030,
+      "principal": "48000"
+    },
+    {
+      "year": 2031,
+      "principal": "48000"
+    }
+  ],
+  "stated": {
+    "lines": {
+      "19": "0.3333"
+    }
+  }
+}

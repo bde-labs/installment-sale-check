@@ -1,0 +1,49 @@
+{
+  "sale": {
+    "selling_price": "8000000",
+    "assumed_debt": "0",
+    "cost_basis": "2000000",
+    "depreciation": "0",
+    "selling_expenses": "0",
+    "recapture_1245_1250": "0",
+    "year_of_sale": 2026
+  },
+  "payments": [
+    {
+      "year": 2026,
+      "principal": "1000000"
+    },
+    {
+      "year": 2027,
+      "principal": "7000000"
+    }
+  ],
+  "section_453a": {
+    "taxpayer": "individual",
+    "other_obligations_same_year": "0",
+    "rate_slices": [
+      {
+        "share_of_gain": "0.5",
+        "max_rate": "0.2"
+      },
+      {
+        "share_of_gain": "0.5",
+        "max_rate": "0.2"
+      }
+    ],
+    "underpayment_rate": "0.07",
+    "exempt": "none"
+  },
+  "stated": {
+    "by_year": {
+      "2026": {
+        "income": "750000.00",
+        "interest_453a": "21000.00"
+      },
+      "2027": {
+        "income": "5250000.00",
+        "interest_453a": "0.00"
+      }
+    }
+  }
+}
