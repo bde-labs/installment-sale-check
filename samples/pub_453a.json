@@ -1,0 +1,58 @@
+{
+  "gpp_places": 5,
+  "sale": {
+    "selling_price": "15000000",
+    "assumed_debt": "0",
+    "cost_basis": "0",
+    "depreciation": "0",
+    "selling_expenses": "500000",
+    "recapture_1245_1250": "0",
+    "year_of_sale": 2022
+  },
+  "payments": [
+    {
+      "year": 2022,
+      "principal": "1000000"
+    },
+    {
+      "year": 2023,
+      "principal": "5000000"
+    },
+    {
+      "year": 2024,
+      "principal": "9000000"
+    }
+  ],
+  "section_453a": {
+    "taxpayer": "corporation",
+    "other_obligations_same_year": "0",
+    "rate_slices": [
+      {
+        "share_of_gain": "1",
+        "max_rate": "0.21"
+      }
+    ],
+    "underpayment_rate": {
+      "2022": "0.06",
+      "2023": "0.08",
+      "2024": "0.08"
+    },
+    "exempt": "none"
+  },
+  "stated": {
+    "by_year": {
+      "2022": {
+        "income": "966670.00",
+        "interest_453a": "109620"
+      },
+      "2023": {
+        "income": "4833350.00",
+        "interest_453a": "93960"
+      },
+      "2024": {
+        "income": "8700030.00",
+        "interest_453a": "0"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "sale": {
+    "selling_price": "500000",
+    "assumed_debt": "300000",
+    "cost_basis": "400000",
+    "depreciation": "250000",
+    "selling_expenses": "30000",
+    "recapture_1245_1250": "20000",
+    "year_of_sale": 2026
+  },
+  "payments": [
+    {
+      "year": 2026,
+      "principal": "50000"
+    }
+  ],
+  "stated": {
+    "lines": {
+      "13": "200000.00",
+      "17": "100000.00",
+      "18": "300000.00",
+      "19": "1.0000",
+      "24": "170000.00"
+    },
+    "by_year": {
+      "2026": {
+        "income": "170000.00"
+      }
+    }
+  }
+}
