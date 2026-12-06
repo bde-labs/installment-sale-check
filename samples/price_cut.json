@@ -1,0 +1,54 @@
+{
+  "sale": {
+    "selling_price": "100000",
+    "assumed_debt": "0",
+    "cost_basis": "40000",
+    "depreciation": "0",
+    "selling_expenses": "0",
+    "recapture_1245_1250": "0",
+    "year_of_sale": 2024
+  },
+  "payments": [
+    {
+      "year": 2024,
+      "principal": "20000"
+    },
+    {
+      "year": 2025,
+      "principal": "20000"
+    },
+    {
+      "year": 2026,
+      "principal": "15000"
+    },
+    {
+      "year": 2027,
+      "principal": "15000"
+    },
+    {
+      "year": 2028,
+      "principal": "15000"
+    }
+  ],
+  "price_reduction": {
+    "year": 2026,
+    "new_price": "85000",
+    "income_reported_before": "24000"
+  },
+  "stated": {
+    "by_year": {
+      "2024": {
+        "income": "12000.00"
+      },
+      "2025": {
+        "income": "12000.00"
+      },
+      "2026": {
+        "income": "7000.00"
+      },
+      "2027": {
+        "income": "7000.00"
+      }
+    }
+  }
+}

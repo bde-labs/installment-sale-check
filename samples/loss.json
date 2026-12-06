@@ -1,0 +1,18 @@
+{
+  "sale": {
+    "selling_price": "100000",
+    "assumed_debt": "0",
+    "cost_basis": "100000",
+    "depreciation": "0",
+    "selling_expenses": "1",
+    "recapture_1245_1250": "0",
+    "year_of_sale": 2026
+  },
+  "payments": [
+    {
+      "year": 2026,
+      "principal": "10000"
+    }
+  ],
+  "stated": {}
+}
